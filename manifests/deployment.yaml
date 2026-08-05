@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: playground
-          image: wil42/playground:v2     # <-- passer a :v2 pour la mise a jour
+          image: wil42/playground:v1     # <-- passer a :v2 pour la mise a jour
           ports:
             - containerPort: 8888
 ---
